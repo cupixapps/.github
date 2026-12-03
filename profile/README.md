@@ -39,6 +39,7 @@ Cupix 프론트엔드 팀의 GitHub organization입니다.
 | <a href="https://github.com/cupixapps/ci-scaleset-poc" target="_blank"><b>ci-scaleset-poc</b></a> | scale set PoC (temporary) |
 | <a href="https://github.com/cupixapps/spec-flow" target="_blank"><b>spec-flow</b></a> | Prism 프로젝트별 스펙 변경과 SQ·DE·Jira 이슈 흐름을 한눈에 보는 뷰어 |
 | <a href="https://github.com/cupixapps/desk-spike" target="_blank"><b>desk-spike</b></a> | Prism Desk designer-flow spike: minimal frontend + skills for Desk end-to-end tests |
+| <a href="https://github.com/cupixapps/handbook" target="_blank"><b>handbook</b></a> | Cupix 공유 강의·가이드 모음 (GitHub Pages) |
 
 ## Automation
 
