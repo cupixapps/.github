@@ -43,6 +43,7 @@ Cupix 프론트엔드 팀의 GitHub organization입니다.
 | <a href="https://github.com/cupixapps/pipeguard" target="_blank"><b>pipeguard</b></a> | regression test for pipeline |
 | <a href="https://github.com/cupixapps/pipeguard-spec" target="_blank"><b>pipeguard-spec</b></a> | spec docs for pipeguard |
 | <a href="https://github.com/cupixapps/samplemaker" target="_blank"><b>samplemaker</b></a> | make sample |
+| <a href="https://github.com/cupixapps/onprem" target="_blank"><b>onprem</b></a> | CupixWorks on-prem: Elixir API 서버, 처리 에이전트, 프론트 패치, 설치 패키지, 오프라인 SiteView. |
 
 ## Automation
 
