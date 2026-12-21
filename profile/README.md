@@ -46,6 +46,7 @@ Cupix 프론트엔드 팀의 GitHub organization입니다.
 | <a href="https://github.com/cupixapps/onprem" target="_blank"><b>onprem</b></a> | CupixWorks on-prem: Elixir API 서버, 처리 에이전트, 프론트 패치, 설치 패키지, 오프라인 SiteView. |
 | <a href="https://github.com/cupixapps/pointcloud-align" target="_blank"><b>pointcloud-align</b></a> | align pointcloud |
 | <a href="https://github.com/cupixapps/carson-benchmark-cma" target="_blank"><b>carson-benchmark-cma</b></a> | Benchmark fixtures: copies of cupix cut at task base commits. Not a development repository. |
+| <a href="https://github.com/cupixapps/drone-panorama-stitcher" target="_blank"><b>drone-panorama-stitcher</b></a> | Panorama stitching for drone-captured images. |
 
 ## Automation
 
