@@ -48,6 +48,8 @@ Cupix 프론트엔드 팀의 GitHub organization입니다.
 | <a href="https://github.com/cupixapps/carson-benchmark-cma" target="_blank"><b>carson-benchmark-cma</b></a> | Benchmark fixtures: copies of cupix cut at task base commits. Not a development repository. |
 | <a href="https://github.com/cupixapps/drone-panorama-stitcher" target="_blank"><b>drone-panorama-stitcher</b></a> | Panorama stitching for drone-captured images. |
 | <a href="https://github.com/cupixapps/cupix-icon" target="_blank"><b>cupix-icon</b></a> | 설명 없음 |
+| <a href="https://github.com/cupixapps/stan-coding-fixture-a" target="_blank"><b>stan-coding-fixture-a</b></a> | STAN test fixture for Prism Coding verification (#5210) |
+| <a href="https://github.com/cupixapps/stan-coding-fixture-b" target="_blank"><b>stan-coding-fixture-b</b></a> | STAN test fixture for Prism Coding verification (#5210) |
 
 ## Automation
 
